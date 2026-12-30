@@ -6,7 +6,7 @@
 
 Скрипт на случай, если у мема ещё осталось качество 🤝
 
-[📦 Скачать ZIP](https://github.com/toortik-sys/shakalizator-github/archive/refs/heads/main.zip)
+[📦 Скачать ZIP](https://github.com/toortik-sys/Shakalizator/archive/refs/heads/main.zip)
 
 ## Как пользоваться
 

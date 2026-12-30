@@ -6,7 +6,7 @@
 
 For memes that haven't been reposted enough times yet 🤝
 
-[📦 Download ZIP](https://github.com/toortik-sys/shakalizator-github/archive/refs/heads/main.zip)
+[📦 Download ZIP](https://github.com/toortik-sys/Shakalizator/archive/refs/heads/main.zip)
 
 ## How to use
 
